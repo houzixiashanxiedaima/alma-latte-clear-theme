@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="396" viewBox="0 0 960 396" role="img" aria-labelledby="title desc">
+  <title id="title">Catppuccin Latte 和 Latte Clear 模型选择器配色对照</title>
+  <desc id="desc">相同灰蓝背景和选中行，右侧的模型名称与辅助文字更深。</desc>
+  <defs>
+    <g id="menu">
+      <rect width="424" height="214" rx="14" fill="#e6e9ef" stroke="#bcc0cc"/>
+      <path d="M0 49H424" stroke="#bcc0cc"/>
+      <circle cx="26" cy="23" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M31 28l6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <text x="48" y="31" font-size="17" fill="currentColor">Search models…</text>
+      <rect x="7" y="132" width="410" height="74" rx="9" fill="#d6dae2"/>
+      <path d="M20 157l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="currentColor" font-size="19" font-weight="600">
+        <text x="48" y="82">Everyday</text>
+        <text x="48" y="163">Reasoning</text>
+      </g>
+      <g font-size="16" opacity="0.8">
+        <text x="48" y="109">128K  ·  General conversation</text>
+        <text x="48" y="190">256K  ·  Code and analysis</text>
+      </g>
+      <rect x="0" y="228" width="424" height="58" rx="14" fill="#eff1f5" stroke="#bcc0cc"/>
+      <circle cx="393" cy="257" r="17" fill="#8839ef"/>
+      <path d="M393 265v-16m-7 7 7-7 7 7" stroke="#eff1f5" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <rect width="960" height="396" rx="20" fill="#eff1f5"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <g transform="translate(36 78)">
+      <text y="-26" x="2" font-size="24" font-weight="600" fill="#4c4f69">Catppuccin Latte</text>
+      <use href="#menu" color="#4c4f69" fill="#6c6f85"/>
+      <text x="20" y="263" font-size="17" opacity="0.8" fill="#4c4f69">Reasoning  ⌄</text>
+    </g>
+    <g transform="translate(500 78)">
+      <text y="-26" x="2" font-size="24" font-weight="600" fill="#3d405a">Catppuccin Latte <tspan fill="#603594">Clear</tspan></text>
+      <use href="#menu" color="#292d46" fill="#353850"/>
+      <text x="20" y="263" font-size="17" opacity="0.8" fill="#3d405a">Reasoning  ⌄</text>
+    </g>
+  </g>
+</svg>

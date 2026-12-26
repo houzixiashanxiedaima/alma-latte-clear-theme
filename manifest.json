@@ -1,0 +1,14 @@
+{
+  "id": "latte-clear-theme",
+  "name": "Latte Clear Theme",
+  "version": "1.0.0",
+  "description": "Alma 浅色主题，保留 Catppuccin Latte 的底色与紫色强调色，加深模型名称、菜单说明和行内代码。",
+  "author": "houzixiashanxiedaima",
+  "repository": "https://github.com/houzixiashanxiedaima/alma-latte-clear-theme",
+  "main": "main.js",
+  "engines": { "alma": ">=0.4.3085" },
+  "type": "theme",
+  "permissions": [],
+  "activationEvents": ["onStartup"],
+  "keywords": ["alma", "catppuccin", "latte", "light", "theme"]
+}
